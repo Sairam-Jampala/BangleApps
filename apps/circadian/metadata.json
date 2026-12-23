@@ -1,0 +1,23 @@
+{
+  "id": "circadian",
+  "name": "Circadian Recorder",
+  "shortName": "Circadian",
+  "version": "0.09",
+  "author": "Sairam-Jampala",
+  "description": "Wearable-based circadian rhythm estimation using accelerometer data, on-device mathematical modelling and oscillator visualisation.",
+  "icon": "app.png",
+  "tags": "health,tool",
+  "supports": ["BANGLEJS2"],
+  "readme": "README.md",
+  "storage": [
+    {
+      "name": "circadian.app.js",
+      "url": "app.js"
+    },
+    {
+      "name": "circadian app logo.img",
+      "url": "app-icon.js",
+      "evaluate": true
+    }
+  ]
+}
